@@ -1,0 +1,50 @@
+{
+  "method": "phase-randomized measured spectral envelopes, loudness stabilized; synthetic continuous texture, not raw field recording",
+  "sources": {
+    "glass": [
+      "glass__wood_roll_00.wav",
+      "glass__wood_roll_01.wav",
+      "glass__wood_roll_02.wav"
+    ],
+    "wood": [
+      "wood_land_00.wav",
+      "wood_land_01.wav"
+    ],
+    "metal": [
+      "metal_land_21.wav"
+    ],
+    "stone": [
+      "ceramic__metal_impact_00.wav"
+    ],
+    "rubber": [
+      "rubber_land_18.wav",
+      "rubber_land_19.wav",
+      "rubber_land_20.wav"
+    ],
+    "gel": [
+      "gelatin_rub_12.wav",
+      "gelatin_rub_13.wav",
+      "gelatin_rub_14.wav"
+    ],
+    "brush": [
+      "brush_rub_26.wav",
+      "brush_rub_27.wav",
+      "brush_rub_28.wav"
+    ],
+    "sand": [
+      "sand_rub_23.wav",
+      "sand_rub_24.wav",
+      "sand_rub_25.wav"
+    ],
+    "water": [
+      "water_land_29.wav",
+      "water_land_30.wav",
+      "water_land_31.wav"
+    ],
+    "syrup": [
+      "syrup_press_32.wav",
+      "syrup_press_33.wav",
+      "syrup_press_34.wav"
+    ]
+  }
+}

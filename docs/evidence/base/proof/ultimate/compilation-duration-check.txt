@@ -1,0 +1,2 @@
+PASS: Choose clips totalling 4–10 minutes; selected 0.07 minutes.
+No output created. Existing Unified 4-second compilation proof retained. Full 4–10 minute export not rendered in this environment.

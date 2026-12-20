@@ -1,0 +1,41 @@
+test_audio_unique_and_deterministic (test_autonomous.AutonomousTests.test_audio_unique_and_deterministic) ... ok
+test_bad_schema (test_autonomous.AutonomousTests.test_bad_schema) ... ok
+test_compile (test_autonomous.AutonomousTests.test_compile) ... ok
+test_example_projects (test_autonomous.AutonomousTests.test_example_projects) ... ok
+test_unsupported (test_autonomous.AutonomousTests.test_unsupported) ... ok
+test_adaptive_and_comparison_plan (test_core.Tests.test_adaptive_and_comparison_plan) ... ok
+test_audio (test_core.Tests.test_audio) ... ok
+test_box_and_sweep (test_core.Tests.test_box_and_sweep) ... ok
+test_comparison_duration (test_core.Tests.test_comparison_duration) ... ok
+test_dimensions (test_core.Tests.test_dimensions) ... ok
+test_examples (test_core.Tests.test_examples) ... ok
+test_guided_distinct_values (test_core.Tests.test_guided_distinct_values) ... ok
+test_guided_models (test_core.Tests.test_guided_models) ... ok
+test_invalid (test_core.Tests.test_invalid) ... ok
+test_join_pcm (test_core.Tests.test_join_pcm) ... ok
+test_json_preserve_unknown (test_core.Tests.test_json_preserve_unknown) ... ok
+test_legacy_fixed_plan (test_core.Tests.test_legacy_fixed_plan) ... ok
+test_legacy_partial (test_core.Tests.test_legacy_partial) ... ok
+test_old_launch_library (test_core.Tests.test_old_launch_library) ... ok
+test_restitution_model (test_core.Tests.test_restitution_model) ... ok
+test_stretch_periodic (test_core.Tests.test_stretch_periodic) ... ok
+test_unsupported_pacing (test_core.Tests.test_unsupported_pacing) ... ok
+test_gate_and_contact (test_foley.FoleyTests.test_gate_and_contact) ... ok
+test_licenses (test_foley.FoleyTests.test_licenses) ... ok
+test_material_bank (test_foley.FoleyTests.test_material_bank) ... ok
+test_real_sample (test_foley.FoleyTests.test_real_sample) ... ok
+test_all_projects (test_ultimate.Ultimate.test_all_projects) ... ok
+test_checks (test_ultimate.Ultimate.test_checks) ... ok
+test_gate (test_ultimate.Ultimate.test_gate) ... ok
+test_generation (test_ultimate.Ultimate.test_generation) ... ok
+test_old_examples (test_ultimate.Ultimate.test_old_examples) ... ok
+test_pair_definitions (test_ultimate.Ultimate.test_pair_definitions) ... ok
+test_continuous_no_air (test_unified.Unified.test_continuous_no_air) ... ok
+test_examples (test_unified.Unified.test_examples) ... ok
+test_pair_catalogue (test_unified.Unified.test_pair_catalogue) ... ok
+test_waveform_pairs (test_unified.Unified.test_waveform_pairs) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 3.819s
+
+OK

@@ -1,0 +1,1 @@
+Close NULL Studio. Back up core.py, studio.py and studio_render.py. Extract these three replacement files into the folder containing LAUNCH.bat and replace them. Restart normally. ETA is per active project, excludes final encoding, and appears after completed frames. No new dependencies.

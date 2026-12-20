@@ -1,0 +1,31 @@
+{
+  "peak_dbfs": -2.66,
+  "rms_dbfs": -26.18,
+  "duration": 3.0,
+  "profile": "continuous material contact v2",
+  "trace_scope": "sampled relative tangential velocity and sphere-to-surface separation, material-pair aggregate",
+  "source_events": 16,
+  "marble_impacts": 6,
+  "other_events": 0,
+  "active_pairs": [
+    {
+      "materials": [
+        "glass",
+        "oak"
+      ],
+      "textures": [
+        "glass"
+      ],
+      "active_seconds": 1.467
+    }
+  ],
+  "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+  "settings": {
+    "enabled": true,
+    "intensity": 35.0,
+    "exaggeration": 65.0,
+    "frequency": "Balanced",
+    "seed": 18,
+    "preserve_marble": true
+  }
+}

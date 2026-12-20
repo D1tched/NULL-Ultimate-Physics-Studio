@@ -1,0 +1,362 @@
+{
+  "benchmarks/NULL-ASMR-B-Thick-Jelly-Squish.mp4": {
+    "sha256": "43bf39f349d7726c86a2b858f0d69c43363291388200121542d3575a971a5cd2",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 240,
+          "height": 426,
+          "avg_frame_rate": "24/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    },
+    "mean_volume": "-45.4 dB",
+    "max_volume": "-19.1 dB"
+  },
+  "benchmarks/Render-Theory-Marble-Mix-D-Smooth.mp4": {
+    "sha256": "ae110fd909fc4a391c40125bbc8822f41f4ac3c9bda28845885518f4b044730f",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 360,
+          "height": 640,
+          "avg_frame_rate": "60/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "30.000000"
+      }
+    },
+    "mean_volume": "-26.4 dB",
+    "max_volume": "-2.6 dB"
+  },
+  "proof/ultimate/12s-audio-only-remix.mp4": {
+    "sha256": "9d973e6760e1de06b88a5ec3735fecb23ca2f9c1be7584572d401e983c27b1d8",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    },
+    "mean_volume": "-40.7 dB",
+    "max_volume": "-11.4 dB"
+  },
+  "proof/ultimate/12s-full-length-preview.mp4": {
+    "sha256": "d23bee7668b3b0381413eb9f784d2303b8c306344b38be75d78ffdd9b30c93ce",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    },
+    "mean_volume": "-37.8 dB",
+    "max_volume": "-8.5 dB"
+  },
+  "proof/ultimate/brush.mp4": {
+    "sha256": "c033bac0e4f3210ebd305f464b4a294dda57f8731ae6fdc4caf528a574be7d7b",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 240,
+          "height": 426,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-47.8 dB",
+    "max_volume": "-32.3 dB"
+  },
+  "proof/ultimate/cloth.mp4": {
+    "sha256": "3555a2d1e620b62225465ed3230443da0ce5a61be12717d44f3eb91ddedd9ecc",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-47.4 dB",
+    "max_volume": "-25.6 dB"
+  },
+  "proof/ultimate/compression.mp4": {
+    "sha256": "2d897acacaadf4d13363c90b8cc34811c70be40184c4c88c25ae12c2975a4ded",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-56.5 dB",
+    "max_volume": "-29.3 dB"
+  },
+  "proof/ultimate/elastic.mp4": {
+    "sha256": "08c979d0640d4d97764bd3c96d0e89e6a4ca7ae785a35c3f4ba84ec00ff7e582",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-47.5 dB",
+    "max_volume": "-35.0 dB"
+  },
+  "proof/ultimate/granular.mp4": {
+    "sha256": "0164744e5e6612464a5933b9a16745fceba27e5afb4ff35f0bcd2198791a1a1a",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-39.3 dB",
+    "max_volume": "-23.7 dB"
+  },
+  "proof/ultimate/jelly.mp4": {
+    "sha256": "06063da2c4799e64b723c75d0798d2c7faeb61fb5aac3fdd6a1d7df1691321ee",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-45.4 dB",
+    "max_volume": "-26.9 dB"
+  },
+  "proof/ultimate/liquid.mp4": {
+    "sha256": "6badf8c210a263047757a421d82d6f77a42ef49fac889dd6a4d70c9307833d51",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-48.2 dB",
+    "max_volume": "-26.6 dB"
+  },
+  "proof/ultimate/magnetic.mp4": {
+    "sha256": "0279c1d54f073f8fd59abe6f4ffda8c1fee35554b289ecfdfb93f36e7f6701b1",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-44.0 dB",
+    "max_volume": "-27.2 dB"
+  },
+  "proof/ultimate/mixed.mp4": {
+    "sha256": "7a21ac3cfbbe4e97049c9befe4f44a639470ade99341ae27230ee3364ba85ebf",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-47.3 dB",
+    "max_volume": "-30.2 dB"
+  },
+  "proof/ultimate/rigid.mp4": {
+    "sha256": "f361a7c92f61d1ed3721c04b2c0bde3173e06c3bb45e47cfdd6b72201184439c",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "2.000000"
+      }
+    },
+    "mean_volume": "-34.8 dB",
+    "max_volume": "-11.2 dB"
+  },
+  "proof/ultimate/12s-Mix-D-calibrated.mp4": {
+    "sha256": "b1d30eed6e75f5815467dd2759cf399a875c6d5142219e7219b0d0444603c8c8",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 128,
+          "height": 228,
+          "avg_frame_rate": "12/1"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    },
+    "mean_volume": "-32.4 dB",
+    "max_volume": "-3.1 dB"
+  }
+}

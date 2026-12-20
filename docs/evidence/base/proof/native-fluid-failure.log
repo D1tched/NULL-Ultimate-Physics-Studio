@@ -1,0 +1,22 @@
+NULL JOB /tmp/null-fluid-native/Native-Honey-like-Viscosity-Test-f48a73fc
+NULL ETA TOTAL 12
+NULL TRIAL 1/1 | 0.01 | 12 frames | offset 0 / 12
+NULL FLUID viscosity 0.01 m2/s; baking resolution 24
+Traceback (most recent call last):
+  File "<BUILD_WORKSPACE>/unified-build/NULL-Unified-Studio/core.py", line 189, in render
+    try:run_process(cmd,progress,cancel)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<BUILD_WORKSPACE>/unified-build/NULL-Unified-Studio/core.py", line 117, in run_process
+    if p.wait()!=0:raise RuntimeError(f"Process failed ({p.returncode}): {cmd[0]}")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Process failed (-6): /usr/bin/blender
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/test_native_fluid.py", line 5, in <module>
+    print(render(p,{'blender':'/usr/bin/blender','ffmpeg':'/usr/bin/ffmpeg','ffprobe':'/usr/bin/ffprobe','output':'/tmp/null-fluid-native'},print,audio_only=True))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<BUILD_WORKSPACE>/unified-build/NULL-Unified-Studio/core.py", line 196, in render
+    raise RuntimeError(f"Blender failed. See {log}")
+RuntimeError: Blender failed. See /tmp/null-fluid-native/Native-Honey-like-Viscosity-Test-f48a73fc/render.log

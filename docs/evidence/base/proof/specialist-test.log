@@ -1,0 +1,39 @@
+NULL JOB /tmp/null-unified-proof/Specialist-audio-validation-637826ef
+NULL QUALITY Balanced: 8 samples
+NULL SHOT 1/3 | brushes
+NULL JOB /tmp/null-unified-proof/Specialist-audio-validation-637826ef/shot-01/specialist/What-if-bristle-stiffness-changed-405d0d3b
+NULL TRIAL 1/1 | 40 | 60 frames | offset 0 / 60
+NULL SOLVER spring contact approximation
+NULL PREFLIGHT LIMITED | deformable/field/fluids require visual review
+NULL WORKER COMPLETE
+NULL FOLEY | 4 material-pair events
+NULL QUALITY Balanced: 8 samples
+NULL SHOT 2/3 | viscosity
+NULL JOB /tmp/null-unified-proof/Specialist-audio-validation-637826ef/shot-02/specialist/What-if-kinematic-viscosity-changed-a844eccc
+NULL TRIAL 1/1 | 0.01 | 60 frames | offset 0 / 60
+NULL SOLVER particle-fluid approximation
+NULL PREFLIGHT LIMITED | deformable/field/fluids require visual review
+NULL WORKER COMPLETE
+NULL FOLEY | 14 material-pair events
+NULL QUALITY Balanced: 8 samples
+NULL SHOT 3/3 | jelly_course
+NULL JOB /tmp/null-unified-proof/Specialist-audio-validation-637826ef/shot-03/specialist/What-if-jelly-softness-changed-a479c6be
+NULL TRIAL 1/3 | 15 | 60 frames | offset 0 / 180
+NULL SOLVING jelly press (inertia, elastic constraints and contact)
+NULL PREFLIGHT PASS | 0.0 m sampled penetration
+NULL SOLVER Particle constraint jelly model
+NULL WORKER COMPLETE
+NULL FOLEY | 2 material-pair events
+NULL TRIAL 2/3 | 40 | 60 frames | offset 60 / 180
+NULL SOLVING jelly ridge (inertia, elastic constraints and contact)
+NULL PREFLIGHT PASS | 0.0 m sampled penetration
+NULL SOLVER Particle constraint jelly model
+NULL WORKER COMPLETE
+NULL FOLEY | 3 material-pair events
+NULL TRIAL 3/3 | 70 | 60 frames | offset 120 / 180
+NULL SOLVING jelly spread (inertia, elastic constraints and contact)
+NULL PREFLIGHT PASS | 0.0 m sampled penetration
+NULL SOLVER Particle constraint jelly model
+NULL WORKER COMPLETE
+NULL FOLEY | 3 material-pair events
+SPECIALIST AUDIO RESULT /tmp/null-unified-proof/Specialist-audio-validation-637826ef

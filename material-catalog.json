@@ -1,0 +1,530 @@
+{
+  "glass": {
+    "family": "brittle",
+    "audio_parent": "glass",
+    "rigid_base": "glass",
+    "coverage": "rigid approximation",
+    "density_kg_m3": null,
+    "tone_scale": 1.0
+  },
+  "tempered_glass": {
+    "family": "brittle",
+    "audio_parent": "glass",
+    "rigid_base": "glass",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 2500,
+    "tone_scale": 1.06
+  },
+  "porcelain": {
+    "family": "brittle",
+    "audio_parent": "ceramic",
+    "rigid_base": "ceramic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": null,
+    "tone_scale": 0.92
+  },
+  "polished_stone": {
+    "family": "brittle",
+    "audio_parent": "stone",
+    "rigid_base": "stone",
+    "coverage": "rigid approximation",
+    "density_kg_m3": null,
+    "tone_scale": 0.8
+  },
+  "concrete": {
+    "family": "brittle",
+    "audio_parent": "stone",
+    "rigid_base": "stone",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 2300,
+    "tone_scale": 0.82
+  },
+  "ice": {
+    "family": "brittle",
+    "audio_parent": "ice",
+    "rigid_base": "ice",
+    "coverage": "rigid approximation",
+    "density_kg_m3": null,
+    "tone_scale": 1.03
+  },
+  "steel": {
+    "family": "metal",
+    "audio_parent": "metal",
+    "rigid_base": "metal",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 7850,
+    "tone_scale": 1.02
+  },
+  "aluminium": {
+    "family": "metal",
+    "audio_parent": "metal",
+    "rigid_base": "metal",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 2700,
+    "tone_scale": 1.08
+  },
+  "copper": {
+    "family": "metal",
+    "audio_parent": "metal",
+    "rigid_base": "metal",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 8960,
+    "tone_scale": 0.88
+  },
+  "brass": {
+    "family": "metal",
+    "audio_parent": "metal",
+    "rigid_base": "metal",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 8500,
+    "tone_scale": 0.96
+  },
+  "cast_iron": {
+    "family": "metal",
+    "audio_parent": "metal",
+    "rigid_base": "metal",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 7200,
+    "tone_scale": 0.78
+  },
+  "titanium": {
+    "family": "metal",
+    "audio_parent": "metal",
+    "rigid_base": "metal",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 4500,
+    "tone_scale": 1.05
+  },
+  "acrylic": {
+    "family": "polymer",
+    "audio_parent": "plastic",
+    "rigid_base": "plastic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1180,
+    "tone_scale": 1.07
+  },
+  "polycarbonate": {
+    "family": "polymer",
+    "audio_parent": "plastic",
+    "rigid_base": "plastic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1200,
+    "tone_scale": 0.96
+  },
+  "abs": {
+    "family": "polymer",
+    "audio_parent": "plastic",
+    "rigid_base": "plastic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1050,
+    "tone_scale": 0.9
+  },
+  "nylon": {
+    "family": "polymer",
+    "audio_parent": "plastic",
+    "rigid_base": "plastic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1140,
+    "tone_scale": 1.04
+  },
+  "hdpe": {
+    "family": "polymer",
+    "audio_parent": "plastic",
+    "rigid_base": "plastic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 950,
+    "tone_scale": 0.83
+  },
+  "hardened_resin": {
+    "family": "polymer",
+    "audio_parent": "plastic",
+    "rigid_base": "plastic",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1150,
+    "tone_scale": 1.02
+  },
+  "rubber": {
+    "family": "elastic",
+    "audio_parent": "rubber",
+    "rigid_base": "rubber",
+    "coverage": "rigid approximation",
+    "density_kg_m3": null,
+    "tone_scale": 1.0
+  },
+  "silicone": {
+    "family": "elastic",
+    "audio_parent": "rubber",
+    "rigid_base": "rubber",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1150,
+    "tone_scale": 0.83
+  },
+  "tpu": {
+    "family": "elastic",
+    "audio_parent": "rubber",
+    "rigid_base": "rubber",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1200,
+    "tone_scale": 1.05
+  },
+  "neoprene": {
+    "family": "elastic",
+    "audio_parent": "rubber",
+    "rigid_base": "rubber",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 1250,
+    "tone_scale": 0.88
+  },
+  "latex": {
+    "family": "elastic",
+    "audio_parent": "rubber",
+    "rigid_base": "rubber",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 950,
+    "tone_scale": 1.06
+  },
+  "foam_rubber": {
+    "family": "elastic",
+    "audio_parent": "rubber",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": 120,
+    "tone_scale": 0.78
+  },
+  "gelatin": {
+    "family": "gel",
+    "audio_parent": "gelatin",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.92
+  },
+  "agar": {
+    "family": "gel",
+    "audio_parent": "gelatin",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.98
+  },
+  "silicone_gel": {
+    "family": "gel",
+    "audio_parent": "gelatin",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.82
+  },
+  "hydrogel": {
+    "family": "gel",
+    "audio_parent": "gelatin",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.04
+  },
+  "putty": {
+    "family": "gel",
+    "audio_parent": "rubber",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.79
+  },
+  "modelling_clay": {
+    "family": "gel",
+    "audio_parent": "rubber",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.76
+  },
+  "cotton": {
+    "family": "fibrous",
+    "audio_parent": "brush",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.88
+  },
+  "silk": {
+    "family": "fibrous",
+    "audio_parent": "brush",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.04
+  },
+  "denim": {
+    "family": "fibrous",
+    "audio_parent": "brush",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.92
+  },
+  "felt": {
+    "family": "fibrous",
+    "audio_parent": "brush",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.78
+  },
+  "nylon_bristles": {
+    "family": "fibrous",
+    "audio_parent": "brush",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.04
+  },
+  "silicone_bristles": {
+    "family": "fibrous",
+    "audio_parent": "brush",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.87
+  },
+  "dry_sand": {
+    "family": "granular",
+    "audio_parent": "sand",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.04
+  },
+  "wet_sand": {
+    "family": "granular",
+    "audio_parent": "sand",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.81
+  },
+  "gravel": {
+    "family": "granular",
+    "audio_parent": "sand",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.87
+  },
+  "glass_beads": {
+    "family": "granular",
+    "audio_parent": "glass",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.03
+  },
+  "steel_pellets": {
+    "family": "granular",
+    "audio_parent": "metal",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.93
+  },
+  "kinetic_sand": {
+    "family": "granular",
+    "audio_parent": "sand",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.78
+  },
+  "sponge": {
+    "family": "porous",
+    "audio_parent": "foam",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.82
+  },
+  "memory_foam": {
+    "family": "porous",
+    "audio_parent": "foam",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.76
+  },
+  "eva_foam": {
+    "family": "porous",
+    "audio_parent": "foam",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.92
+  },
+  "expanded_polystyrene": {
+    "family": "porous",
+    "audio_parent": "foam",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.08
+  },
+  "cardboard": {
+    "family": "porous",
+    "audio_parent": "foam",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.9
+  },
+  "open_cell_foam": {
+    "family": "porous",
+    "audio_parent": "foam",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.85
+  },
+  "pine": {
+    "family": "wood",
+    "audio_parent": "wood",
+    "rigid_base": "wood",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 500,
+    "tone_scale": 0.95
+  },
+  "oak": {
+    "family": "wood",
+    "audio_parent": "wood",
+    "rigid_base": "wood",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 750,
+    "tone_scale": 0.86
+  },
+  "bamboo": {
+    "family": "wood",
+    "audio_parent": "wood",
+    "rigid_base": "wood",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 700,
+    "tone_scale": 1.07
+  },
+  "plywood": {
+    "family": "wood",
+    "audio_parent": "wood",
+    "rigid_base": "wood",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 600,
+    "tone_scale": 0.92
+  },
+  "cork": {
+    "family": "wood",
+    "audio_parent": "wood",
+    "rigid_base": "wood",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 240,
+    "tone_scale": 0.77
+  },
+  "fibreboard": {
+    "family": "wood",
+    "audio_parent": "wood",
+    "rigid_base": "wood",
+    "coverage": "rigid approximation",
+    "density_kg_m3": 750,
+    "tone_scale": 0.82
+  },
+  "water": {
+    "family": "liquid",
+    "audio_parent": "water",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 1.0
+  },
+  "oil": {
+    "family": "liquid",
+    "audio_parent": "water",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.88
+  },
+  "glycerin": {
+    "family": "liquid",
+    "audio_parent": "syrup",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.8
+  },
+  "liquid_soap": {
+    "family": "liquid",
+    "audio_parent": "slime",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.95
+  },
+  "paint": {
+    "family": "liquid",
+    "audio_parent": "water",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.91
+  },
+  "liquid_chocolate": {
+    "family": "liquid",
+    "audio_parent": "syrup",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.78
+  },
+  "honey": {
+    "family": "complex_fluid",
+    "audio_parent": "syrup",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.81
+  },
+  "syrup": {
+    "family": "complex_fluid",
+    "audio_parent": "syrup",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.91
+  },
+  "slime": {
+    "family": "complex_fluid",
+    "audio_parent": "slime",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.86
+  },
+  "oobleck": {
+    "family": "complex_fluid",
+    "audio_parent": "syrup",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.92
+  },
+  "ferrofluid": {
+    "family": "complex_fluid",
+    "audio_parent": "water",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.96
+  },
+  "toothpaste": {
+    "family": "complex_fluid",
+    "audio_parent": "syrup",
+    "rigid_base": null,
+    "coverage": "catalog only / existing specialist where applicable",
+    "density_kg_m3": null,
+    "tone_scale": 0.76
+  }
+}

@@ -1,0 +1,45 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Local user state and secrets
+settings.json
+queue.json
+approvals.json
+render-history.json
+last-preview.json
+*.pem
+*.key
+*.pfx
+*.p12
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Generated render and QA output (historical docs/evidence preserved)
+renders/
+qa-pipeline/
+qa-render/
+qa-rigid-brush/
+qa-*/
+**/frame-*.png
+**/audio-variation-*/
+**/Previews/
+**/Final/
+**/preflight/
+**/cache/
+proof/**
+!proof/ultimate/
+!proof/ultimate/.gitkeep
+*.blend1
+*.tmp
+*.zip
+*_backup_*/

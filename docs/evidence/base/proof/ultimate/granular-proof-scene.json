@@ -1,0 +1,31 @@
+{
+  "format": "null.scene.v1",
+  "title": "Dry Sand / Channel / Steel",
+  "fps": 12,
+  "quality": "Intelligent Quality",
+  "aspect": "9:16",
+  "background": "Warm beige",
+  "audio": {
+    "enabled": true,
+    "intensity": 35.0,
+    "exaggeration": 65.0,
+    "frequency": "Balanced",
+    "seed": 17,
+    "preserve_marble": true
+  },
+  "shots": [
+    {
+      "type": "lab",
+      "seconds": 2.0,
+      "label": "Relative compaction 20%",
+      "family": "granular",
+      "recipe": "channel",
+      "material": "dry_sand",
+      "fixture": "steel",
+      "level": 20.0,
+      "size": 1.0,
+      "drive": 1.0,
+      "geometry": "cube"
+    }
+  ]
+}

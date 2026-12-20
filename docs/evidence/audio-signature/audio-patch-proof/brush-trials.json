@@ -1,0 +1,212 @@
+[
+  {
+    "trial": "trial-01",
+    "report": {
+      "peak_dbfs": -20.4,
+      "rms_dbfs": -34.26,
+      "duration": 2.4,
+      "profile": "continuous material contact v2",
+      "trace_scope": "bristle probe contact counts",
+      "source_events": 9,
+      "marble_impacts": 0,
+      "other_events": 0,
+      "active_pairs": [
+        {
+          "materials": [
+            "silicone_bristles",
+            "metal"
+          ],
+          "textures": [
+            "brush",
+            "metal"
+          ],
+          "active_seconds": 1.35
+        }
+      ],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 18,
+        "preserve_marble": true
+      }
+    },
+    "preflight": {
+      "status": "PASS",
+      "scope": "sampled free bristle control points against sphere probe; no curve segment, root or self collision guarantee",
+      "points": 175104,
+      "max_sampled_penetration_m": 9.652895827105823e-08,
+      "nonfinite": 0
+    }
+  },
+  {
+    "trial": "trial-02",
+    "report": {
+      "peak_dbfs": -20.33,
+      "rms_dbfs": -34.48,
+      "duration": 2.4,
+      "profile": "continuous material contact v2",
+      "trace_scope": "bristle probe contact counts",
+      "source_events": 9,
+      "marble_impacts": 0,
+      "other_events": 0,
+      "active_pairs": [
+        {
+          "materials": [
+            "silicone_bristles",
+            "metal"
+          ],
+          "textures": [
+            "brush",
+            "metal"
+          ],
+          "active_seconds": 1.317
+        }
+      ],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 19,
+        "preserve_marble": true
+      }
+    },
+    "preflight": {
+      "status": "PASS",
+      "scope": "sampled free bristle control points against sphere probe; no curve segment, root or self collision guarantee",
+      "points": 175104,
+      "max_sampled_penetration_m": 9.51736324195096e-08,
+      "nonfinite": 0
+    }
+  },
+  {
+    "trial": "trial-03",
+    "report": {
+      "peak_dbfs": -20.19,
+      "rms_dbfs": -34.59,
+      "duration": 2.4,
+      "profile": "continuous material contact v2",
+      "trace_scope": "bristle probe contact counts",
+      "source_events": 9,
+      "marble_impacts": 0,
+      "other_events": 0,
+      "active_pairs": [
+        {
+          "materials": [
+            "silicone_bristles",
+            "metal"
+          ],
+          "textures": [
+            "brush",
+            "metal"
+          ],
+          "active_seconds": 1.317
+        }
+      ],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 20,
+        "preserve_marble": true
+      }
+    },
+    "preflight": {
+      "status": "PASS",
+      "scope": "sampled free bristle control points against sphere probe; no curve segment, root or self collision guarantee",
+      "points": 175104,
+      "max_sampled_penetration_m": 8.739834206350494e-08,
+      "nonfinite": 0
+    }
+  },
+  {
+    "trial": "trial-04",
+    "report": {
+      "peak_dbfs": -19.54,
+      "rms_dbfs": -34.53,
+      "duration": 2.4,
+      "profile": "continuous material contact v2",
+      "trace_scope": "bristle probe contact counts",
+      "source_events": 9,
+      "marble_impacts": 0,
+      "other_events": 0,
+      "active_pairs": [
+        {
+          "materials": [
+            "silicone_bristles",
+            "metal"
+          ],
+          "textures": [
+            "brush",
+            "metal"
+          ],
+          "active_seconds": 1.317
+        }
+      ],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 21,
+        "preserve_marble": true
+      }
+    },
+    "preflight": {
+      "status": "PASS",
+      "scope": "sampled free bristle control points against sphere probe; no curve segment, root or self collision guarantee",
+      "points": 175104,
+      "max_sampled_penetration_m": 8.563879627665472e-08,
+      "nonfinite": 0
+    }
+  },
+  {
+    "trial": "trial-05",
+    "report": {
+      "peak_dbfs": -19.91,
+      "rms_dbfs": -34.3,
+      "duration": 2.4,
+      "profile": "continuous material contact v2",
+      "trace_scope": "bristle probe contact counts",
+      "source_events": 9,
+      "marble_impacts": 0,
+      "other_events": 0,
+      "active_pairs": [
+        {
+          "materials": [
+            "silicone_bristles",
+            "metal"
+          ],
+          "textures": [
+            "brush",
+            "metal"
+          ],
+          "active_seconds": 1.333
+        }
+      ],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 22,
+        "preserve_marble": true
+      }
+    },
+    "preflight": {
+      "status": "PASS",
+      "scope": "sampled free bristle control points against sphere probe; no curve segment, root or self collision guarantee",
+      "points": 175104,
+      "max_sampled_penetration_m": 9.995293942521855e-08,
+      "nonfinite": 0
+    }
+  }
+]

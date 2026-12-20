@@ -1,0 +1,262 @@
+[
+  {
+    "shot": "shot-01",
+    "events": [
+      {
+        "time": 0.624981,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.2,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      }
+    ],
+    "audio": {
+      "peak_dbfs": -14.62,
+      "rms_dbfs": -42.66,
+      "duration": 2.4166666666666665,
+      "profile": "continuous material contact v2",
+      "trace_scope": "sampled relative tangential velocity and sphere-to-surface separation, material-pair aggregate",
+      "source_events": 1,
+      "marble_impacts": 0,
+      "other_events": 1,
+      "played_impact_cues": 1,
+      "active_pairs": [],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 18,
+        "preserve_marble": true
+      }
+    }
+  },
+  {
+    "shot": "shot-02",
+    "events": [
+      {
+        "time": 0.645833,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.2,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      },
+      {
+        "time": 0.916667,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 0.27523,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      }
+    ],
+    "audio": {
+      "peak_dbfs": -14.74,
+      "rms_dbfs": -42.49,
+      "duration": 2.4166666666666665,
+      "profile": "continuous material contact v2",
+      "trace_scope": "sampled relative tangential velocity and sphere-to-surface separation, material-pair aggregate",
+      "source_events": 2,
+      "marble_impacts": 0,
+      "other_events": 2,
+      "played_impact_cues": 2,
+      "active_pairs": [],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 19,
+        "preserve_marble": true
+      }
+    }
+  },
+  {
+    "shot": "shot-03",
+    "events": [
+      {
+        "time": 0.604167,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.2,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      },
+      {
+        "time": 1.208333,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 0.63656,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      }
+    ],
+    "audio": {
+      "peak_dbfs": -14.7,
+      "rms_dbfs": -41.51,
+      "duration": 2.4166666666666665,
+      "profile": "continuous material contact v2",
+      "trace_scope": "sampled relative tangential velocity and sphere-to-surface separation, material-pair aggregate",
+      "source_events": 2,
+      "marble_impacts": 0,
+      "other_events": 2,
+      "played_impact_cues": 2,
+      "active_pairs": [],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 20,
+        "preserve_marble": true
+      }
+    }
+  },
+  {
+    "shot": "shot-04",
+    "events": [
+      {
+        "time": 0.604167,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.2,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      },
+      {
+        "time": 1.5,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.00846,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      },
+      {
+        "time": 2.229167,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 0.78001,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      }
+    ],
+    "audio": {
+      "peak_dbfs": -14.62,
+      "rms_dbfs": -39.14,
+      "duration": 2.4166666666666665,
+      "profile": "continuous material contact v2",
+      "trace_scope": "sampled relative tangential velocity and sphere-to-surface separation, material-pair aggregate",
+      "source_events": 3,
+      "marble_impacts": 0,
+      "other_events": 3,
+      "played_impact_cues": 3,
+      "active_pairs": [],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 21,
+        "preserve_marble": true
+      }
+    }
+  },
+  {
+    "shot": "shot-05",
+    "events": [
+      {
+        "time": 0.604167,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.2,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      },
+      {
+        "time": 1.791667,
+        "a": "aluminium",
+        "b": "copper",
+        "objects": [
+          "ball",
+          "__floor"
+        ],
+        "kind": "impact",
+        "strength": 1.2,
+        "pan": 0.0,
+        "source": "sampled rigid normal-contact v2"
+      }
+    ],
+    "audio": {
+      "peak_dbfs": -14.64,
+      "rms_dbfs": -39.99,
+      "duration": 2.4166666666666665,
+      "profile": "continuous material contact v2",
+      "trace_scope": "sampled relative tangential velocity and sphere-to-surface separation, material-pair aggregate",
+      "source_events": 2,
+      "marble_impacts": 0,
+      "other_events": 2,
+      "played_impact_cues": 2,
+      "active_pairs": [],
+      "texture_source": "foley_samples/continuous/DERIVATION.json; recorded spectral envelope approximations",
+      "settings": {
+        "enabled": true,
+        "intensity": 35.0,
+        "exaggeration": 65.0,
+        "frequency": "Balanced",
+        "seed": 22,
+        "preserve_marble": true
+      }
+    }
+  }
+]

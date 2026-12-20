@@ -1,0 +1,2 @@
+# Desktop runtime: Python standard library (Tkinter included in Windows installer).
+# Install Blender, FFmpeg/FFprobe separately; Blender includes its own NumPy.

@@ -1,0 +1,71 @@
+NULL ULTIMATE PHYSICS STUDIO | Universal audio v2 + Signature Studio
+===================================================================
+This is a targeted patch for NULL Ultimate Physics Studio after the
+500-project five-level (0,25,50,75,100) percentage/contrast patch.
+It does not replace the projects, queue, settings, Foley recordings, UI
+theme, Blender installation, or existing outputs.
+
+INSTALL
+1. Finish/cancel the current rendering task and close the application.
+2. Back up your existing NULL-Ultimate-Studio folder.
+3. Extract ALL contents of this zip directly into that folder beside
+   LAUNCH.bat. Replace matching files. Keep all subfolders intact.
+4. Run LAUNCH.bat normally. No pip install or model download required.
+
+USE
+- New projects, queued previews and final renders share the updated audio
+  and Manrope Bold typography automatically.
+- Keep existing audio defaults: intensity 35, exaggeration 65, Balanced.
+- Preview first. The existing preview gate remains required.
+- Existing rendered video: in the studio select a compatible last
+  render, then Remix last render (no video rerender). Original modular
+  job folder must retain its audio_manifest.json and per-shot specs.
+  The patch recomputes rigid/lab contact telemetry with Blender (no
+  PNG renders) at the shot's saved FPS, remixes audio and stream-copies
+  the original video into a new MP4. Original files stay untouched.
+  Without the original cache/specs, full contact reconstruction is not
+  guaranteed. Legacy projects retain their usual supported paths.
+- Typography is camera-aligned, baked into newly rendered frames;
+  an already rendered MP4 will retain its prior typography on remix.
+  Static labels are implemented: fade animations, independent text
+  re-editing and a typography selection panel are not included.
+
+CHANGES
+- Rigid normal reversal + near-contact checks catch additional sampled
+  rebounds. Distinct collision instances are not suppressed by the
+  former global cooldown; tight same-contact duplicates coalesce.
+- Material-pair recorded impacts and derived continuous contact
+  textures, velocity/pressure/contact-driven levels and smooth pan.
+- Quiet gelatin sample envelope kept in the Mix B style; glass/wood
+  legacy impact timbre and glass rolling texture follow Mix D style.
+  Other material pair profiles use the existing recorded/synthesized
+  sample bank and acoustic parent mapping; no network required.
+- Sparse real lab contacts get stronger weighting, with small movement
+  deadbands to avoid amplifying stationary numerical chatter.
+- Material-dependent accent and Manrope Bold typography; bundled SIL
+  OFL license. Bright/dark contrast adapts to the selected background.
+
+QA
+- 500 library projects / 2211 catalog-pair routes tested using schema
+  validation, actual material routes and one short synthetic audio
+  render per project. See release-routing-report.json.
+- 40 actual 144-frame numerical solver trials at 60 FPS, covering all
+  8 lab families, each 0/25/50/75/100; passed sampled solver audits.
+- One real Blender rigid five-level drop test at 24 FPS (matching the
+  uploaded preview); one 60 FPS rolling ramp test; five 60 FPS brush
+  trials (sampled bristle audit is limited). No full-quality movie
+  renders for these tests; the audio was generated from telemetry.
+- Actual Blender stills demonstrate typography (low sample previews).
+- Audio-only re-score stream-copy verified by matching SHA256 hashes
+  for the user's video stream. The source original is not overwritten.
+- 36 automated regression tests passed. Proof reports and short
+  samples included under audio-patch-proof.
+
+LIMITATIONS
+This is not an acoustic wave solver. The 2211 pair mappings are not
+2211 separately recorded physical material pairs. Approximate and
+unsupported physics retain their previous limitations. Some contacts
+may still occur between sampled frames. The QA covers every project's
+audio route, not a full audiovisual render or a subjective listening
+test of every one of the 500 projects. Windows/RTX rendering must
+still be verified locally. No promise of perfect real-world acoustics.
